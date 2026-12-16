@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Writes the entry line to /output/entry.txt."""
+"""
+Revision: README badges and bounty link added.
+Writes the entry line to /output/entry.txt."""
 import os
 
 LINE = 'You call it getting up; I call it abandoning a warm, loyal mattress for a cold floor and unread emails, so five more minutes, coward.'
